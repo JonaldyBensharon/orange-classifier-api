@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+python-multipart
+ai-edge-litert==2.5.0
+Pillow
+numpy

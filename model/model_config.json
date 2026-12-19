@@ -1,0 +1,42 @@
+{
+    "model_name": "MobileNetV2 Orange Classifier",
+    "architecture": "MobileNetV2",
+    "num_classes": 5,
+    "class_names": [
+        "blackspotted_orange",
+        "cankered_orange",
+        "fresh_orange",
+        "green_orange",
+        "rotten_orange"
+    ],
+    "input": {
+        "shape": [
+            1,
+            224,
+            224,
+            3
+        ],
+        "color_mode": "RGB",
+        "resize": [
+            224,
+            224
+        ],
+        "resize_method": "bilinear",
+        "dtype": "float32",
+        "preprocessing": "tf.keras.applications.mobilenet_v2.preprocess_input",
+        "expected_value_range": [
+            -1.0,
+            1.0
+        ]
+    },
+    "output": {
+        "shape": [
+            1,
+            5
+        ],
+        "dtype": "float32",
+        "activation": "softmax",
+        "interpretation": "probabilities in the same order as class_names"
+    },
+    "note": "Classifier always returns one of the five classes; confidence does not verify that input is an orange."
+}
